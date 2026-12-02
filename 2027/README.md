@@ -8,7 +8,7 @@ The 2027 Microsoft InnovAIte Symposium brings Microsoft and TD SYNNEX together w
 | --- | --- |
 | **Edition** | 4th annual |
 | **Dates** | Monday, February 1 – Thursday, February 4, 2027 |
-| **Venue** | Disney's BoardWalk Inn |
+| **Venue** | [Disney's BoardWalk Inn](https://disneyworld.disney.go.com/resorts/boardwalk-inn/) |
 | **Location** | Lake Buena Vista, Florida |
 | **Hosts** | TD SYNNEX and Microsoft |
 | **Audience** | TD SYNNEX Microsoft partners and customers |
@@ -22,9 +22,18 @@ The 2027 Microsoft InnovAIte Symposium brings Microsoft and TD SYNNEX together w
 - Technical breakouts and hands-on labs.
 - Practice-building workshops and Innovation Studio solution showcases.
 - Solution and program announcements, and networking with Microsoft-focused partners.
-- **Thursday, February 4 — optional workshops** (attendees select one track):
-  - *Technical Workshop Track* (one session from each block) — Block 1: *Unifying On-Premises and Cloud: Practical Azure Arc Implementation* or *Building a Resilient Cloud: Master Azure Security*; Block 2: *Architecting Success: Building Azure Environments with WAF & CAF* or *From Legacy to Leading Edge: Modernizing Data with Microsoft Fabric*.
-  - *Customer Zero Workshop* — an interactive Microsoft Copilot business strategy session (two attendees per company: one technical or practice lead and one business lead) covering Copilot maturity assessment, adoption strategy, customer workshops, pricing, and a 30/60/90-day action plan.
+- **Thursday, February 4 — optional workshops**:
+  - *Track 1 - Azure - Applications in the Modern World*
+     - From Legacy to Leading Edge: Modernizing Data with Fabric  
+  - *Track 2 - Security - Resilience as a Growth Engine* 
+      - Block 1: Building a Resilient Cloud: Master Azure Security
+      - Block 2: *Defending the Digital Edge: Master M365 Endpoint Security*
+  - *Track 3 - Accelerate DevOps: Master GitHub*
+     - Beyond Code: GitHub for Collaboration, DevOps & AI
+  - *Track 4 - Azure - From Adoption to Scale*
+     - Unifying On-Premises and Cloud:  Practical Azure Arc Implementation  
+  - *Track 5 - Customer Zero Workshop*
+      - An interactive Microsoft Copilot business strategy session (two attendees per company: one technical or practice lead and one business lead) covering Copilot maturity assessment, adoption strategy, customer workshops, pricing, and a 30/60/90-day action plan.
 
 ## Folders
 
