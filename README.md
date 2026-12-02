@@ -29,7 +29,7 @@ Microsoft InnovAIte is an annual TD SYNNEX and Microsoft partner event that help
 | --- | --- |
 | Agenda | Published agenda, agenda at a glance, and schedule updates |
 | Business Sessions | Keynotes, business-track presentations, and business workshops |
-| Technical Sessions | Technical-track presentations, labs, demos, and technical workshops (2026 onward) |
+| Technical Sessions | Technical-track presentations, labs, demos, and technical workshops |
 | Speakers | Speaker list, approved bios, and approved headshots |
 | Event Materials | Event overview, attendee guides, maps, exhibitor material, and handouts |
 | Media | Approved photos, videos, recordings, podcasts, and social posts |
